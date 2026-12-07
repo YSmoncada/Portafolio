@@ -19,31 +19,4 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/YSmoncada/MANDALA-NUEVO",
     imagen: "/images/mandala-login.png",
   },
-  {
-    titulo: "Gestor de Tareas",
-    descripcion:
-      "Aplicación web para organizar tareas diarias con filtros por prioridad y almacenamiento local.",
-    categoria: "web",
-    tecnologias: ["Astro", "TypeScript", "CSS"],
-    demoUrl: "#",
-    repoUrl: "#",
-  },
-  {
-    titulo: "Clima en Tiempo Real",
-    descripcion:
-      "Consulta el pronóstico del tiempo de cualquier ciudad usando una API pública.",
-    categoria: "app",
-    tecnologias: ["JavaScript", "API REST", "CSS"],
-    demoUrl: "#",
-    repoUrl: "#",
-  },
-  {
-    titulo: "Generador de Contraseñas",
-    descripcion:
-      "Herramienta rápida para crear contraseñas seguras con longitud y caracteres personalizables.",
-    categoria: "herramienta",
-    tecnologias: ["HTML", "TypeScript", "Seguridad"],
-    demoUrl: "#",
-    repoUrl: "#",
-  },
 ];
